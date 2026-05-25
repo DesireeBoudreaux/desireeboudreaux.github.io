@@ -1,7 +1,7 @@
 //Step 1. Declaring Variables
 let income = 2500;    //Household income
-let rent = 750;    //Rent paid per month
-let groceries = 650;    //Grocery bill estimated per month
+let rent = 1000;    //Rent paid per month
+let groceries = 400;    //Grocery bill estimated per month
 let utilities =  300;    //Utility bill estimated per month
 
 //Step 2. Calculate total expenses
